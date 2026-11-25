@@ -12,7 +12,7 @@ public class PressButton : MonoBehaviour
     public enum Move {move, vanish, appear, flip }
     public Move action;
     [Header("Only if move")]
-    [SerializeField] private GameObject MoveSpot;
+    [SerializeField][Tooltip("An empty object tells the script to move there")] private GameObject MoveSpot;
     [SerializeField] public float TimeVar = 1f;
     public Vector3 Mover;
     public Vector3 OG;
@@ -112,7 +112,7 @@ public class PressButton : MonoBehaviour
         }
         if (collision.gameObject.CompareTag("Player") && Toggle == true)
         {
-            Debug.Log("is toggle");
+            Debug.Log("is toggled");
             if (ActVar == 5)
             {
                 isPress = true;
@@ -156,7 +156,7 @@ public class PressButton : MonoBehaviour
             {
                 isFlip = false;
             }
-            if (isFlip == false)
+            if (isFlip == false && ActVar == 7)
             {
                 Sqr.transform.Rotate(0f, -180f, 0f);
             }
