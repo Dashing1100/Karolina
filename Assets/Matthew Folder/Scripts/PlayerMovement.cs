@@ -66,11 +66,13 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float airAccelerationMultiplier = 0.8f;
     [SerializeField] private float jumpWalkSlowness = .5f;
     [SerializeField] private float speedMultiplier = 1f;
+    [SerializeField] private float floatPower = 1f;
 
     [Header("other stats idk")]
     private bool isGrounded = true;
     private bool isOnWall = false;
     private bool isResisting = false;
+    private bool isFloating = false;
     private bool isCrouching = false;
     private bool jumpCTXheld = false;
     private Vector2 xForce;
@@ -104,6 +106,10 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         //Debug.Log(rb.linearVelocityX);
+        if (isFloating == true)
+        {
+            rb.linearVelocityY = Mathf.Clamp(rb.linearVelocityY, -floatPower, 20);
+        }
 
         jumpForce = Mathf.Clamp(jumpForce, minJumpForce, maxJumpForce);
         if (jumpCTXheld == true)
@@ -291,9 +297,14 @@ public class PlayerMovement : MonoBehaviour
     public void OnJump(InputAction.CallbackContext ctx)
     {
         //Debug.Log("please jump please");
-        if(isPrincess == true)
+        if (ctx.started && isPrincess == true)
         {
             bufferTime.Trigger();
+            isFloating = true;
+        }
+        else if (ctx.canceled && isPrincess == true)
+        {
+            isFloating = false;
         }
         if (ctx.started && isPrincess == false)
         {
