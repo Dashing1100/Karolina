@@ -625,6 +625,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e000bb5a50949442a9b7ef28f7234eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LockCamera
+  xPos: 2
 --- !u!1 &138309927
 GameObject:
   m_ObjectHideFlags: 0
