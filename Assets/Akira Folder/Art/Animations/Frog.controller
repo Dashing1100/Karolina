@@ -163,9 +163,6 @@ AnimatorStateTransition:
   - m_ConditionMode: 4
     m_ConditionEvent: xSpeed
     m_EventTreshold: 0.01
-  - m_ConditionMode: 4
-    m_ConditionEvent: yVel
-    m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 2040254172724409845}
   m_Solo: 0
@@ -369,9 +366,6 @@ AnimatorStateTransition:
   - m_ConditionMode: 4
     m_ConditionEvent: xSpeed
     m_EventTreshold: 0.01
-  - m_ConditionMode: 3
-    m_ConditionEvent: yVel
-    m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 2040254172724409845}
   m_Solo: 0
