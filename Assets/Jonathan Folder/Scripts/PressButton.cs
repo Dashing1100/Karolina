@@ -51,6 +51,10 @@ public class PressButton : MonoBehaviour
         {
             Sqr.SetActive(false);
         }
+        if (ActVar == 5)
+        {
+            isMover = true;
+        }
     }
 
     private void Awake()
@@ -62,11 +66,12 @@ public class PressButton : MonoBehaviour
     {
         if(Flippy == true)
         {
-            
+
         }
         if (isPress == true && isMover == true)
         {
             Sqr.transform.position = Vector3.Lerp(Sqr.transform.position, Mover, Time.deltaTime * TimeVar);
+            
         }
         else if (isPress == false && isMover == true)
         {
@@ -76,10 +81,12 @@ public class PressButton : MonoBehaviour
         if (isGhost == true && Sqr != null)
         {
             Sqr.SetActive(false);
+            
         }
         else if (isGhost == false && Sqr != null)
         {
             Sqr.SetActive(true);
+            
         }
         
         
@@ -92,14 +99,17 @@ public class PressButton : MonoBehaviour
             if (ActVar == 5)
             {
                 isPress = true;
+                Debug.Log("2609");
             }
            if (ActVar == 1)
             {
                 isGhost = true;
+                Debug.Log("1123");
             }
            if (ActVar == 3)
             {
                 isGhost = false;
+                Debug.Log("6412");
             }
            if (ActVar == 7)
             {
@@ -108,6 +118,7 @@ public class PressButton : MonoBehaviour
             if (isFlip == true)
             {
                 Sqr.transform.Rotate(0f, 180f, 0f);
+                Debug.Log("1920");
             }
         }
         if (collision.gameObject.CompareTag("Player") && Toggle == true)
