@@ -308,7 +308,7 @@ public class PlayerMovement : MonoBehaviour
         {
             isFloating = false;
         }
-        if (ctx.started && isPrincess == false)
+        if (ctx.started && isPrincess == false && (isGrounded || isOnWall))
         {
             jumpCTXheld = true;
 
