@@ -90,6 +90,7 @@ public class PlayerMovement : MonoBehaviour
     private static readonly int xSpeedHash = Animator.StringToHash("xSpeed");
     private static readonly int xResistingHash = Animator.StringToHash("xResisting");
     private static readonly int jumpHash = Animator.StringToHash("jump");
+    private static readonly int floatingHash = Animator.StringToHash("floating");
     private static readonly int yVelHash = Animator.StringToHash("yVel");
     private static readonly int isCrouchingHash = Animator.StringToHash("isCrouching");
 
@@ -154,6 +155,7 @@ public class PlayerMovement : MonoBehaviour
         animator.SetBool(IsGroundedHash, isGrounded);
         animator.SetFloat(xSpeedHash, Mathf.Abs(rb.linearVelocityX));
         animator.SetBool(xResistingHash, isResisting);
+        animator.SetBool(floatingHash, isFloating);
         animator.SetFloat(yVelHash, rb.linearVelocityY);
         animator.SetBool(isCrouchingHash, isCrouching);
     }
