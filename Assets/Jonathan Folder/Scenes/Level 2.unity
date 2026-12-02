@@ -4556,7 +4556,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 945919389891447780, guid: 15d48bea2210d2e42a84edbdf9fc2fc0, type: 3}
       propertyPath: Lens.OrthographicSize
-      value: 28.9
+      value: 18.7
       objectReference: {fileID: 0}
     - target: {fileID: 1127073052519585189, guid: 15d48bea2210d2e42a84edbdf9fc2fc0, type: 3}
       propertyPath: m_Name
@@ -4568,7 +4568,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3114799019101903937, guid: 15d48bea2210d2e42a84edbdf9fc2fc0, type: 3}
       propertyPath: orthographic size
-      value: 28.9
+      value: 18.7
       objectReference: {fileID: 0}
     - target: {fileID: 5997350904335256204, guid: 15d48bea2210d2e42a84edbdf9fc2fc0, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4612,11 +4612,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6550124344943292029, guid: 15d48bea2210d2e42a84edbdf9fc2fc0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.423
+      value: 7.3646226
       objectReference: {fileID: 0}
     - target: {fileID: 6550124344943292029, guid: 15d48bea2210d2e42a84edbdf9fc2fc0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 14.233367
+      value: 8.235171
       objectReference: {fileID: 0}
     - target: {fileID: 7792680194616594299, guid: 15d48bea2210d2e42a84edbdf9fc2fc0, type: 3}
       propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -5176,20 +5176,24 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1181256235}
     - target: {fileID: 921532668614371468, guid: 55d7d703102a0744aac4db38deca183d, type: 3}
+      propertyPath: orthographic
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 921532668614371468, guid: 55d7d703102a0744aac4db38deca183d, type: 3}
       propertyPath: orthographic size
-      value: 28.9
+      value: 18.7
       objectReference: {fileID: 0}
     - target: {fileID: 3033975655768542369, guid: 55d7d703102a0744aac4db38deca183d, type: 3}
       propertyPath: Lens.OrthographicSize
-      value: 28.9
+      value: 18.7
       objectReference: {fileID: 0}
     - target: {fileID: 3972230354118637056, guid: 55d7d703102a0744aac4db38deca183d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -9.776531
+      value: -7.452743
       objectReference: {fileID: 0}
     - target: {fileID: 3972230354118637056, guid: 55d7d703102a0744aac4db38deca183d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 14.222751
+      value: 8.224555
       objectReference: {fileID: 0}
     - target: {fileID: 5675698118369765878, guid: 55d7d703102a0744aac4db38deca183d, type: 3}
       propertyPath: m_Name
