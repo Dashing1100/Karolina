@@ -3,7 +3,12 @@ using UnityEngine;
 
 public class PressButton : MonoBehaviour
 {
-    public int ActVar = 0; 
+    private ButtonSound _soundEmitter;
+
+   
+    
+    
+
     [Header("Interact type")]
    [SerializeField] public bool Hold = false;
    [SerializeField] public bool Toggle = false;
@@ -11,6 +16,7 @@ public class PressButton : MonoBehaviour
     [SerializeField] private GameObject Sqr;
     public enum Move {move, vanish, appear, flip }
     public Move action;
+    public int ActVar = 0;
     [Header("Only if move")]
     [SerializeField][Tooltip("An empty object tells the script to move there")] private GameObject MoveSpot;
     [SerializeField] public float TimeVar = 1f;
@@ -59,7 +65,7 @@ public class PressButton : MonoBehaviour
 
     private void Awake()
     {
-       
+        _soundEmitter = GetComponent<ButtonSound>();
     }
     // Update is called once per frame
     void Update()
@@ -91,25 +97,24 @@ public class PressButton : MonoBehaviour
         
         
     }
+    
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        _soundEmitter.Play("Confirm");
         if (collision.gameObject.CompareTag("Player") && Hold == true)
         {
             Debug.Log("is held");
             if (ActVar == 5)
             {
                 isPress = true;
-                Debug.Log("2609");
             }
            if (ActVar == 1)
             {
                 isGhost = true;
-                Debug.Log("1123");
             }
            if (ActVar == 3)
             {
                 isGhost = false;
-                Debug.Log("6412");
             }
            if (ActVar == 7)
             {
@@ -118,7 +123,6 @@ public class PressButton : MonoBehaviour
             if (isFlip == true)
             {
                 Sqr.transform.Rotate(0f, 180f, 0f);
-                Debug.Log("1920");
             }
         }
         if (collision.gameObject.CompareTag("Player") && Toggle == true)
