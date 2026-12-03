@@ -51,6 +51,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float minJumpForce = 5f;
     [SerializeField] private float maxJumpForce = 5f;
     [SerializeField] private float speedOfJumpIncrease = 1;
+    [SerializeField] private float numberOfWallJumps = 1;
+    private float numberOfWallJumpsLeft;
     [SerializeField] private bool isPrincess;
 
     [Header("Control QOL")]
@@ -101,6 +103,7 @@ public class PlayerMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         playerCollider = GetComponent<BoxCollider2D>();
         animator = GetComponent<Animator>();
+        numberOfWallJumpsLeft = numberOfWallJumps;
     }
 
     // Update is called once per frame
@@ -170,6 +173,7 @@ public class PlayerMovement : MonoBehaviour
         if (isGrounded)
         {
             jumpCoyoteTime.Trigger();
+            numberOfWallJumpsLeft = numberOfWallJumps;
         }
         if (isOnWall)
         {
@@ -207,7 +211,7 @@ public class PlayerMovement : MonoBehaviour
         if (!bufferTime.IsReady())
         {
             // only when touching ground or wall
-            if (!wallCoyoteTime.IsReady() || !jumpCoyoteTime.IsReady())
+            if (!wallCoyoteTime.IsReady() && numberOfWallJumpsLeft > 0 || !jumpCoyoteTime.IsReady())
             {
                 rb.linearVelocityY = jumpForce;
                 jumpForce = baseJumpForce;
@@ -225,6 +229,7 @@ public class PlayerMovement : MonoBehaviour
                     rb.linearVelocityX = boost;
 
                     wallCoyoteTime.Drain();
+                    numberOfWallJumpsLeft--;
                 }
 
                 jumpCoyoteTime.Drain();
