@@ -1564,7 +1564,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 15.329374
+  orthographic size: 16.36812
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -4079,6 +4079,9 @@ GameObject:
   - component: {fileID: 1399825517}
   - component: {fileID: 1399825516}
   - component: {fileID: 1399825519}
+  - component: {fileID: 1399825522}
+  - component: {fileID: 1399825521}
+  - component: {fileID: 1399825520}
   m_Layer: 0
   m_Name: Square
   m_TagString: Untagged
@@ -4098,11 +4101,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
-  ActVar: 0
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 8300000, guid: 9f644388295764f4ea1c4becba277f00, type: 3}
+  togglePlayed: 0
   Hold: 1
   Toggle: 0
   Sqr: {fileID: 1960196854}
   action: 3
+  ActVar: 0
   MoveSpot: {fileID: 0}
   TimeVar: 1
   Mover: {x: 0, y: 0, z: 0}
@@ -4228,6 +4234,137 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 0.24124622}
   m_EdgeRadius: 0
+--- !u!82 &1399825520
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1399825515}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &1399825521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1399825515}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6be41a18fcc4b9448c94c3f37d8bbf7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundProfile
+  clips:
+  - {fileID: 0}
+  volume: 1
+  volumeVariance: 0.05
+  pitch: 1
+  pitchVariance: 0.1
+  loop: 0
+--- !u!114 &1399825522
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1399825515}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cc416ff26512a24687bb471b2206845, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
+  sounds:
+  - key: 
+    profile: {fileID: 1399825521}
 --- !u!1 &1425145594
 GameObject:
   m_ObjectHideFlags: 0
@@ -6667,6 +6804,9 @@ GameObject:
   - component: {fileID: 2069953746}
   - component: {fileID: 2069953745}
   - component: {fileID: 2069953744}
+  - component: {fileID: 2069953750}
+  - component: {fileID: 2069953749}
+  - component: {fileID: 2069953748}
   m_Layer: 0
   m_Name: Square (1)
   m_TagString: Untagged
@@ -6732,11 +6872,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
-  ActVar: 0
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 8300000, guid: 9f644388295764f4ea1c4becba277f00, type: 3}
+  togglePlayed: 0
   Hold: 1
   Toggle: 0
   Sqr: {fileID: 2101380414}
   action: 2
+  ActVar: 0
   MoveSpot: {fileID: 0}
   TimeVar: 1
   Mover: {x: 0, y: 0, z: 0}
@@ -6816,6 +6959,136 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &2069953748
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2069953743}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &2069953749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2069953743}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6be41a18fcc4b9448c94c3f37d8bbf7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundProfile
+  clips: []
+  volume: 1
+  volumeVariance: 0.05
+  pitch: 1
+  pitchVariance: 0.1
+  loop: 0
+--- !u!114 &2069953750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2069953743}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cc416ff26512a24687bb471b2206845, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
+  sounds:
+  - key: 
+    profile: {fileID: 2069953749}
 --- !u!1 &2081244008
 GameObject:
   m_ObjectHideFlags: 0
