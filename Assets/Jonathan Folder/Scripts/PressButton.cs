@@ -1,13 +1,16 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Audio;
 
 public class PressButton : MonoBehaviour
 {
     private ButtonSound _soundEmitter;
 
-   
-    
-    
+    public AudioClip soundEffect;
+    public AudioClip holdOff;
+    private AudioSource audioSource;
+
+    public bool togglePlayed = false;
 
     [Header("Interact type")]
    [SerializeField] public bool Hold = false;
@@ -30,8 +33,10 @@ public class PressButton : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-       
-        switch(action)
+        audioSource = GetComponent<AudioSource>();
+
+
+        switch (action)
         {
             case Move.move:
                 ActVar = 5;
@@ -100,9 +105,9 @@ public class PressButton : MonoBehaviour
     
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        _soundEmitter.Play("Confirm");
         if (collision.gameObject.CompareTag("Player") && Hold == true)
         {
+            audioSource.PlayOneShot(soundEffect);
             Debug.Log("is held");
             if (ActVar == 5)
             {
@@ -127,6 +132,13 @@ public class PressButton : MonoBehaviour
         }
         if (collision.gameObject.CompareTag("Player") && Toggle == true)
         {
+            if (Toggle == true && togglePlayed == false)
+            {
+                audioSource.PlayOneShot(soundEffect);
+                togglePlayed = true;
+            }
+            
+
             Debug.Log("is toggled");
             if (ActVar == 5)
             {
@@ -154,6 +166,7 @@ public class PressButton : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player") && Hold == true)
         {
+                audioSource.PlayOneShot(holdOff);
             Debug.Log("is nolonger held");
             if (ActVar == 5)
             {

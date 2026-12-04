@@ -1830,6 +1830,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 8300000, guid: 9f644388295764f4ea1c4becba277f00, type: 3}
   Hold: 1
   Toggle: 0
   Sqr: {fileID: 797702591}
@@ -1986,8 +1988,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -3245,6 +3247,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 8300000, guid: 9f644388295764f4ea1c4becba277f00, type: 3}
   Hold: 1
   Toggle: 0
   Sqr: {fileID: 1080427962}
@@ -3401,8 +3405,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -4086,6 +4090,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 8300000, guid: 9f644388295764f4ea1c4becba277f00, type: 3}
   Hold: 1
   Toggle: 0
   Sqr: {fileID: 1596788980}
@@ -4261,8 +4267,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -4837,6 +4843,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 0}
   Hold: 0
   Toggle: 1
   Sqr: {fileID: 1400682368}
@@ -4993,8 +5001,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -10608,6 +10616,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 0}
   Hold: 0
   Toggle: 1
   Sqr: {fileID: 56317791}
@@ -10764,8 +10774,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -11123,6 +11133,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 0}
   Hold: 0
   Toggle: 1
   Sqr: {fileID: 834073547}
@@ -11279,8 +11291,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -11418,6 +11430,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 8300000, guid: 9f644388295764f4ea1c4becba277f00, type: 3}
   Hold: 1
   Toggle: 0
   Sqr: {fileID: 530161409}
@@ -11574,8 +11588,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -12458,6 +12472,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 0}
   Hold: 0
   Toggle: 1
   Sqr: {fileID: 1940523276}
@@ -12614,8 +12630,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -12753,6 +12769,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 0}
   Hold: 0
   Toggle: 1
   Sqr: {fileID: 1781685340}
@@ -12909,8 +12927,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -13048,6 +13066,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d723b486e46379a408e36a56a26d0b90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressButton
+  soundEffect: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  holdOff: {fileID: 0}
   Hold: 0
   Toggle: 1
   Sqr: {fileID: 2107376101}
@@ -13204,8 +13224,8 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_Resource: {fileID: 8300000, guid: 191079fe1b13f4b458c35a4dde576681, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
