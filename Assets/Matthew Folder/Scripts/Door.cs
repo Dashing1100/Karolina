@@ -12,8 +12,11 @@ public class Door : MonoBehaviour
         SceneManager.LoadScene(Level);
     }
 
-    public void Doorpresser(InputAction.CallbackContext ctx)
+    public void Update()
     {
-
+        if (princessInDoor && frogInDoor)
+        {
+            ChangeScene();
+        }
     }
 }

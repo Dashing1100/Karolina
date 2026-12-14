@@ -53,7 +53,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float speedOfJumpIncrease = 1;
     [SerializeField] private float numberOfWallJumps = 1;
     private float numberOfWallJumpsLeft;
-    [SerializeField] private bool isPrincess;
+    public bool isPrincess;
 
     [Header("Control QOL")]
     [Tooltip("In seconds. Time after leaving the jump window you are still able to jump.")][SerializeField] private Cooldown jumpCoyoteTime = new(-100);
