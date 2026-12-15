@@ -25,7 +25,7 @@ public class PressButton : MonoBehaviour
     [SerializeField] public float TimeVar = 1f;
     public Vector3 Mover;
     public Vector3 OG;
-    private bool isPress = false;
+    public bool isPress = false;
     private bool isMover = false;
     private bool isGhost = false;
     private bool isFlip = false;
