@@ -8,8 +8,20 @@ public class TongueGrapple : MonoBehaviour
     [SerializeField] private LayerMask grappleLayer;
     [SerializeField] private LineRenderer tongue;
 
+    private static readonly int bleh = Animator.StringToHash("Bleh");
+
     private Vector3 grapplePoint;
     private DistanceJoint2D joint;
+    private Animator animator;
+    private Rigidbody2D rb;
+    private Quaternion hitpoint;
+    private bool rotReached = false;
+
+    private void Awake()
+    {
+        animator = GetComponent<Animator>();
+        rb = GetComponent<Rigidbody2D>();
+    }
 
     void Start()
     {
@@ -24,7 +36,27 @@ public class TongueGrapple : MonoBehaviour
         {
             tongue.SetPosition(0, grapplePoint);
             tongue.SetPosition(1, transform.position);
+
+            float atan = Mathf.Atan2(grapplePoint.y - transform.position.y, grapplePoint.x - transform.position.x);
+            if (rotReached == false)
+            {
+                gameObject.transform.rotation = Quaternion.Lerp(gameObject.transform.rotation, Quaternion.Euler(0, 0, atan * Mathf.Rad2Deg - 90), Time.deltaTime * 6f);
+                if(gameObject.transform.rotation == Quaternion.Euler(0, 0, atan * Mathf.Rad2Deg - 90))
+                {
+                    rotReached = true;
+                }
+            }
+            else if (rotReached == true)
+            {
+                gameObject.transform.rotation = Quaternion.Euler(0, 0, atan * Mathf.Rad2Deg - 90);
+            }
         }
+        else if (tongue.enabled == false)
+        {
+            gameObject.transform.rotation = Quaternion.Lerp(gameObject.transform.rotation, Quaternion.Euler(0, 0, 0), Time.deltaTime * 4f);
+            rotReached = false;
+        }
+        animator.SetBool(bleh, tongue.enabled);
     }
 
     public void Grapple(InputAction.CallbackContext ctx)
@@ -37,13 +69,17 @@ public class TongueGrapple : MonoBehaviour
             distance: Mathf.Infinity,
             layerMask: grappleLayer);
 
+            float distance = Vector2.Distance(transform.position, hit.point);
+            distance = Mathf.Clamp(distance, 0, grappleLength);
+            hitpoint = Quaternion.Euler(grapplePoint);
+
             if (hit.collider != null)
             {
                 grapplePoint = hit.point;
-                grapplePoint.z = 0;
+                
                 joint.connectedAnchor = grapplePoint;
                 joint.enabled = true;
-                joint.distance = grappleLength;
+                joint.distance = distance;
                 tongue.enabled = true;
             }
         }
