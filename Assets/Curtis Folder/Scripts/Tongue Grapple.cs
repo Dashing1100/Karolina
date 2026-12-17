@@ -1,4 +1,5 @@
 using System;
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -14,6 +15,7 @@ public class TongueGrapple : MonoBehaviour
     private DistanceJoint2D joint;
     private Animator animator;
     private Rigidbody2D rb;
+    private CinemachineCamera cinemachine;
     private Quaternion hitpoint;
     private bool rotReached = false;
 
@@ -21,6 +23,7 @@ public class TongueGrapple : MonoBehaviour
     {
         animator = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
+        cinemachine = GetComponentInChildren<CinemachineCamera>();
     }
 
     void Start()
@@ -32,16 +35,20 @@ public class TongueGrapple : MonoBehaviour
 
     void Update()
     {
+
+
         if (tongue.enabled == true)
         {
             tongue.SetPosition(0, grapplePoint);
             tongue.SetPosition(1, transform.position);
 
             float atan = Mathf.Atan2(grapplePoint.y - transform.position.y, grapplePoint.x - transform.position.x);
+
             if (rotReached == false)
             {
                 gameObject.transform.rotation = Quaternion.Lerp(gameObject.transform.rotation, Quaternion.Euler(0, 0, atan * Mathf.Rad2Deg - 90), Time.deltaTime * 6f);
-                if(gameObject.transform.rotation == Quaternion.Euler(0, 0, atan * Mathf.Rad2Deg - 90))
+                cinemachine.transform.rotation = Quaternion.Lerp(gameObject.transform.rotation, Quaternion.Euler(0, 0, atan * Mathf.Rad2Deg - 90), Time.deltaTime * 12f);
+                if (gameObject.transform.rotation == Quaternion.Euler(0, 0, atan * Mathf.Rad2Deg - 90))
                 {
                     rotReached = true;
                 }
@@ -49,11 +56,13 @@ public class TongueGrapple : MonoBehaviour
             else if (rotReached == true)
             {
                 gameObject.transform.rotation = Quaternion.Euler(0, 0, atan * Mathf.Rad2Deg - 90);
+                cinemachine.transform.rotation = Quaternion.Euler(0, 0, atan * Mathf.Rad2Deg - 90);
             }
         }
         else if (tongue.enabled == false)
         {
             gameObject.transform.rotation = Quaternion.Lerp(gameObject.transform.rotation, Quaternion.Euler(0, 0, 0), Time.deltaTime * 4f);
+            cinemachine.transform.rotation = Quaternion.Lerp(cinemachine.transform.rotation, Quaternion.Euler(0, 0, 0), Time.deltaTime * 4f);
             rotReached = false;
         }
         animator.SetBool(bleh, tongue.enabled);

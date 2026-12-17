@@ -5184,6 +5184,7 @@ MonoBehaviour:
   TimeVar: 1
   Mover: {x: 0, y: 0, z: 0}
   OG: {x: 0, y: 0, z: 0}
+  isPress: 0
 --- !u!212 &1399825517
 SpriteRenderer:
   serializedVersion: 3
@@ -9211,6 +9212,7 @@ MonoBehaviour:
   TimeVar: 1
   Mover: {x: 0, y: 0, z: 0}
   OG: {x: 0, y: 0, z: 0}
+  isPress: 0
 --- !u!212 &2069953746
 SpriteRenderer:
   serializedVersion: 3
