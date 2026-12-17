@@ -30,6 +30,7 @@ public class PressButton : MonoBehaviour
     private bool isGhost = false;
     private bool isFlip = false;
     private bool Flippy = false;
+    public bool isAni = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
