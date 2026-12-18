@@ -138,12 +138,12 @@ TextureImporter:
       name: level 3 button_0
       rect:
         serializedVersion: 2
-        x: 2
-        y: 45
-        width: 516
-        height: 143
+        x: 0
+        y: 0
+        width: 530
+        height: 198
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -156,77 +156,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: level 3 button_1
-      rect:
-        serializedVersion: 2
-        x: 53
-        y: 142
-        width: 60
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f7325d1b8b7bc9b30800000000000000
-      internalID: 4295510148490011519
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: level 3 button_2
-      rect:
-        serializedVersion: 2
-        x: 427
-        y: 19
-        width: 19
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b2d0eb6188e5a8640800000000000000
-      internalID: 5082979068031143211
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: level 3 button_3
-      rect:
-        serializedVersion: 2
-        x: 459
-        y: 17
-        width: 52
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c6038c8a074e2fbd0800000000000000
-      internalID: -2597762862520192916
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ab17dad1e3bcabe4d80dabb78093f004
     internalID: 0
     vertices: []
     indices: 
@@ -234,12 +168,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":530.0,"y":198.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       level 3 button_0: 3038600417113583435
-      level 3 button_1: 4295510148490011519
-      level 3 button_2: 5082979068031143211
-      level 3 button_3: -2597762862520192916
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

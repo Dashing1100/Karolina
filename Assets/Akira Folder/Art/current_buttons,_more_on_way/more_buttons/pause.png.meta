@@ -159,12 +159,12 @@ TextureImporter:
       name: pause_0
       rect:
         serializedVersion: 2
-        x: 62
-        y: 13
-        width: 194
-        height: 280
+        x: 0
+        y: 0
+        width: 988
+        height: 368
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -177,231 +177,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: pause_1
-      rect:
-        serializedVersion: 2
-        x: 117
-        y: 157
-        width: 223
-        height: 151
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: df018edb8d5d09df0800000000000000
-      internalID: -175405258591694595
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pause_2
-      rect:
-        serializedVersion: 2
-        x: 327
-        y: 110
-        width: 90
-        height: 102
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 19bea8dc6249e4e90800000000000000
-      internalID: -7039526273155404911
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pause_3
-      rect:
-        serializedVersion: 2
-        x: 371
-        y: 101
-        width: 84
-        height: 141
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6b728e648638ea580800000000000000
-      internalID: -8813962936828024906
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pause_4
-      rect:
-        serializedVersion: 2
-        x: 464
-        y: 103
-        width: 90
-        height: 136
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5853244bbb5a28720800000000000000
-      internalID: 2847020140053280133
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pause_5
-      rect:
-        serializedVersion: 2
-        x: 554
-        y: 109
-        width: 40
-        height: 131
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 35cf18637d68151e0800000000000000
-      internalID: -2210837683171623853
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pause_6
-      rect:
-        serializedVersion: 2
-        x: 583
-        y: 110
-        width: 105
-        height: 162
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9eedf1649503c4310800000000000000
-      internalID: 1390539544937357033
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pause_7
-      rect:
-        serializedVersion: 2
-        x: 679
-        y: 180
-        width: 106
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c1c2d4906879e9f10800000000000000
-      internalID: 2278425063433514012
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pause_8
-      rect:
-        serializedVersion: 2
-        x: 681
-        y: 121
-        width: 105
-        height: 66
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5e4503e57da36d230800000000000000
-      internalID: 3663180043585082597
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pause_9
-      rect:
-        serializedVersion: 2
-        x: 800
-        y: 118
-        width: 88
-        height: 137
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 83724796d94e717e0800000000000000
-      internalID: -1794714561753635016
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pause_10
-      rect:
-        serializedVersion: 2
-        x: 878
-        y: 125
-        width: 60
-        height: 228
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9b9f8fdb1a883b8f0800000000000000
-      internalID: -525926503213893191
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 0a47d45c1e4f4084aafb3244abee912a
     internalID: 0
     vertices: []
     indices: 
@@ -409,19 +189,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":988.0,"y":368.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       pause_0: -8878088185706026076
-      pause_1: -175405258591694595
-      pause_10: -525926503213893191
-      pause_2: -7039526273155404911
-      pause_3: -8813962936828024906
-      pause_4: 2847020140053280133
-      pause_5: -2210837683171623853
-      pause_6: 1390539544937357033
-      pause_7: 2278425063433514012
-      pause_8: 3663180043585082597
-      pause_9: -1794714561753635016
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -248,6 +248,26 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: d952299c-6c5c-4786-8a2f-4009e065d858
     m_ActionName: 'Player/Frog Jump[/Keyboard/upArrow]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 5f0fd657-44cb-4503-89c2-6526ede60aa8
+    m_ActionName: 'Player/Frog Interact[/Keyboard/r]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: PrincessDoor, Assembly-CSharp
+        m_MethodName: Doorpresser
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 6166fe16-5d00-48fe-9df8-7d0f301f2b63
+    m_ActionName: 'Player/Princess Interact[/Keyboard/enter]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -272,6 +292,7 @@ MonoBehaviour:
   minJumpForce: 10
   maxJumpForce: 10
   speedOfJumpIncrease: 1
+  numberOfWallJumps: 2
   isPrincess: 1
   jumpCoyoteTime:
     cooldown: 0.1
@@ -395,7 +416,8 @@ GameObject:
   m_Component:
   - component: {fileID: 3017917389756324590}
   - component: {fileID: 945919389891447780}
-  - component: {fileID: 4844521191267967480}
+  - component: {fileID: 8891826408542893756}
+  - component: {fileID: 948881590085690415}
   m_Layer: 0
   m_Name: CinemachineCamera
   m_TagString: Untagged
@@ -443,7 +465,7 @@ MonoBehaviour:
     CustomLookAtTarget: 0
   Lens:
     FieldOfView: 34
-    OrthographicSize: 6.7981057
+    OrthographicSize: 12.8
     NearClipPlane: 0.3
     FarClipPlane: 1000
     Dutch: 0
@@ -461,7 +483,27 @@ MonoBehaviour:
       BarrelClipping: 0.25
       Anamorphism: 0
   BlendHint: 0
---- !u!114 &4844521191267967480
+--- !u!114 &8891826408542893756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2949751833008139593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f453f694addf4275988fac205bc91968, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineConfiner2D
+  BoundingShape2D: {fileID: 0}
+  Damping: 0.5
+  SlowingDistance: 5
+  OversizeWindow:
+    Enabled: 0
+    MaxWindowSize: 0
+    Padding: 0
+  m_LegacyMaxWindowSize: -2
+--- !u!114 &948881590085690415
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -509,7 +551,7 @@ Transform:
   m_GameObject: {fileID: 7822518449904519953}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -5.3081374}
+  m_LocalPosition: {x: 0, y: 3.9090397, z: -5.3081374}
   m_LocalScale: {x: 0.53081375, y: 0.53081375, z: 0.53081375}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -550,7 +592,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 6.7981057
+  orthographic size: 12.8
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
